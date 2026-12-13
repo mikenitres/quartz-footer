@@ -34,10 +34,17 @@ export default ((opts?: FooterOptions) => {
     const links = opts?.links ?? [];
     return (
       <footer class={`${displayClass ?? ""}`}>
-        <p>
+        {/* <p>
           {i18n(cfg?.locale ?? "en-US").components.footer.createdWith}{" "}
           <a href="https://quartz.jzhao.xyz/">Quartz{version ? ` v${version}` : ""}</a> &copy;{" "}
           {year}
+        </p> */}
+        <p>
+          {"Mike Nitres's Notes "}
+          &copy;{" "}
+          {year}{", "}
+          {"licensed under "}
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
         </p>
         {opts?.message ? (
           <p class="footer-message" dangerouslySetInnerHTML={{ __html: opts.message }} />
